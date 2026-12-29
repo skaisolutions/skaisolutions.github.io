@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-menu="https://desktop-jsq6luk.taild30900.ts.net">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Menu</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:24px;box-sizing:border-box;text-align:center;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#1f1412}
+p{margin:0}a{background:#c8161d;color:#fff;text-decoration:none;font-weight:600;padding:12px 28px;border-radius:8px}
+</style>
+</head>
+<body>
+<p>Opening the menu…</p>
+<a id="go" href="https://desktop-jsq6luk.taild30900.ts.net">Open the menu</a>
+<script>
+// Printed QR codes point here as ?TABLECODE. This page only sends the phone on to where the menu is today.
+var menu = document.documentElement.dataset.menu, table = /^\?(\w{4,24})(?:[&=]|$)/.exec(location.search);
+var to = menu + (table ? '/t/' + table[1] : '/');
+document.getElementById('go').href = to;
+location.replace(to);
+</script>
+</body>
+</html>
